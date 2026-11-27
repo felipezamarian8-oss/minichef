@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Chef Aprendiz | Programa de Educação Alimentar Infantil</title>
+  <meta name="description" content="Muito mais que um curso de culinária. O Mini Chef Aprendiz é um programa de educação alimentar infantil para crianças de 5 a 12 anos, com aulas 100% práticas. Pequenos Chefs. Grandes Hábitos.">
+  <meta name="theme-color" content="#D7262E">
+  <meta property="og:title" content="Mini Chef Aprendiz | Pequenos Chefs. Grandes Hábitos.">
+  <meta property="og:description" content="Programa de Educação Alimentar Infantil para crianças de 5 a 12 anos. Aulas 100% práticas: cozinhar, aprender e se divertir.">
+  <meta property="og:image" content="img/fotos/post-curso.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Caveat+Brush&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Ícones (sprite) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-chef" viewBox="0 0 24 24"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"/><path d="M6 17h12"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"/><path d="M10 2c1 .5 2 2 2 5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-carrot" viewBox="0 0 24 24"><path d="M2.27 21.7s9.87-3.5 12.73-6.36a4.5 4.5 0 0 0-6.36-6.37C5.77 11.84 2.27 21.7 2.27 21.7zM8.64 14l-2.05-2.04M15.34 15l-2.46-2.46"/><path d="M22 9s-1.33-2-3.5-2C16.86 7 15 9 15 9s1.33 2 3.5 2S22 9 22 9z"/><path d="M15 2s-2 1.33-2 3.5S15 9 15 9s2-1.84 2-3.5C17 3.33 15 2 15 2z"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a href="#topo" class="brand" aria-label="Mini Chef Aprendiz – início">
+      <img src="img/logo.png" alt="" width="52" height="52">
+      <span class="brand__txt">Mini Chef <b>Aprendiz</b></span>
+    </a>
+    <nav class="nav__links" id="menu" aria-label="Principal">
+      <a href="#programa">O Programa</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#chef-cuca">Chef Cuca</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#cidades">Cidades</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#inscricao" class="btn btn--red btn--sm nav__cta-m">Inscreva seu filho</a>
+    </nav>
+    <a href="#inscricao" class="btn btn--red btn--sm nav__cta">
+      Inscreva seu filho <svg class="ic"><use href="#i-arrow"/></svg>
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <svg class="ic ic--lg"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="topo">
+  <div class="doodles" aria-hidden="true">
+    <svg class="dd dd--heart" style="top:16%;left:4%"><use href="#i-heart"/></svg>
+    <svg class="dd dd--star" style="top:72%;left:2%"><use href="#i-star"/></svg>
+    <svg class="dd dd--chef" style="top:10%;left:47%"><use href="#i-chef"/></svg>
+    <svg class="dd dd--heart dd--y" style="top:84%;left:44%"><use href="#i-heart"/></svg>
+    <svg class="dd dd--star dd--r" style="top:14%;right:3%"><use href="#i-star"/></svg>
+  </div>
+
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <span class="tag tag--red reveal">Programa de Educação Alimentar Infantil</span>
+      <h1 class="hero__title reveal">
+        Muito mais que um curso de
+        <span class="hero__big">culinária!
+          <svg class="scribble" viewBox="0 0 420 40" preserveAspectRatio="none" aria-hidden="true"><path d="M6 28 C 90 10, 200 8, 300 16 S 400 24, 414 14" /></svg>
+        </span>
+      </h1>
+      <p class="hero__lead reveal">Aqui seu filho <strong>aprende</strong>, <strong>se diverte</strong> e leva <strong>aprendizados para a vida toda</strong>. Aulas 100% práticas onde a culinária vira ferramenta para criar uma relação positiva com os alimentos.</p>
+
+      <div class="hero__ctas reveal">
+        <a href="#inscricao" class="btn btn--red btn--lg">
+          <svg class="ic"><use href="#i-chef"/></svg> Quero inscrever meu filho
+        </a>
+        <a href="#programa" class="btn btn--ghost btn--lg">Conhecer o programa</a>
+      </div>
+
+      <ul class="hero__chips reveal" aria-label="Destaques">
+        <li><svg class="ic"><use href="#i-smile"/></svg> 5 a 12 anos</li>
+        <li><svg class="ic"><use href="#i-utensils"/></svg> 4 módulos práticos</li>
+        <li><svg class="ic"><use href="#i-heart"/></svg> Hábitos para a vida</li>
+      </ul>
+    </div>
+
+    <div class="hero__art" aria-hidden="true">
+      <div class="hero__sun"></div>
+      <div class="hero__ring"></div>
+      <figure class="polaroid polaroid--a">
+        <img src="img/fotos/cupcake.jpg" alt="" loading="eager">
+        <figcaption>Eu que fiz!</figcaption>
+      </figure>
+      <figure class="polaroid polaroid--b">
+        <img src="img/fotos/hamburguer.jpg" alt="" loading="eager">
+        <figcaption>Mão na massa!</figcaption>
+      </figure>
+      <img class="hero__cuca" src="img/cuca-acenando.png" alt="">
+      <div class="bubble">Oi! Eu sou o <b>Chef Cuca</b> 👋</div>
+      <div class="sticker"><span>Pequenos<br>Chefs.</span><b>Grandes<br>Hábitos.</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="ribbon-wrap" aria-hidden="true"><div class="ribbon">
+  <div class="ribbon__track">
+    <span>Cozinhar</span><i>✦</i><span>Aprender</span><i>✦</i><span>Se divertir</span><i>✦</i><span>Pequenos Chefs</span><i>✦</i><span>Grandes Hábitos</span><i>✦</i>
+    <span>Cozinhar</span><i>✦</i><span>Aprender</span><i>✦</i><span>Se divertir</span><i>✦</i><span>Pequenos Chefs</span><i>✦</i><span>Grandes Hábitos</span><i>✦</i>
+    <span>Cozinhar</span><i>✦</i><span>Aprender</span><i>✦</i><span>Se divertir</span><i>✦</i><span>Pequenos Chefs</span><i>✦</i><span>Grandes Hábitos</span><i>✦</i>
+    <span>Cozinhar</span><i>✦</i><span>Aprender</span><i>✦</i><span>Se divertir</span><i>✦</i><span>Pequenos Chefs</span><i>✦</i><span>Grandes Hábitos</span><i>✦</i>
+  </div>
+</div>
+</div>
+
+<!-- ============ PROGRAMA ============ -->
+<section class="sec sec--paper" id="programa">
+  <div class="wrap about">
+    <div class="about__media reveal">
+      <img class="about__main" src="img/fotos/turma-ribeirao.jpg" alt="Turma de mini chefs de avental laranja em volta da bancada com seus pratos" loading="lazy">
+      <img class="about__float" src="img/fotos/sorriso-1.jpg" alt="Menina sorrindo de touca e avental do Mini Chef" loading="lazy">
+      <div class="about__badge">
+        <strong data-count="6875">6.875</strong>
+        <span>pessoas acompanham o projeto no Instagram</span>
+      </div>
+    </div>
+
+    <div class="about__copy">
+      <span class="kicker reveal">Nosso propósito</span>
+      <h2 class="h2 reveal">Não é apenas culinária.<br><span class="hl">É educação alimentar para a vida.</span></h2>
+      <p class="reveal">O Mini Chef Aprendiz vai muito além de ensinar receitas. Aqui, a culinária é uma ferramenta para <strong>despertar a curiosidade</strong>, <strong>desenvolver autonomia</strong>, ampliar o contato com novos alimentos e construir uma relação mais positiva com a alimentação.</p>
+      <p class="reveal">Cada experiência é pensada para que a criança possa conhecer, experimentar, preparar e aprender de forma prática, divertida e significativa.</p>
+      <ul class="checks reveal">
+        <li><svg class="ic"><use href="#i-check"/></svg> Aproximar as crianças dos alimentos</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Estimular a autonomia</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Despertar novos sabores e descobertas</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Criar memórias que ficam para a vida</li>
+      </ul>
+      <p class="script reveal">Porque cozinhar é só o começo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIFERENCIAL ============ -->
+<section class="sec sec--cream" id="diferencial">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="tag tag--maroon reveal">Nosso diferencial</span>
+      <h2 class="h2 reveal">Mais do que receitas,<br><span class="hl-y">experiências que transformam.</span></h2>
+    </div>
+
+    <ol class="journey">
+      <li class="step reveal" style="--c:var(--red)">
+        <span class="step__n">01</span>
+        <span class="step__ic"><svg class="ic"><use href="#i-apple"/></svg></span>
+        <h3>Conhecer</h3>
+        <p>Alimentos, sabores e sentidos. A criança descobre de onde vem o que come.</p>
+      </li>
+      <li class="step reveal" style="--c:var(--orange)">
+        <span class="step__n">02</span>
+        <span class="step__ic"><svg class="ic"><use href="#i-search"/></svg></span>
+        <h3>Experimentar</h3>
+        <p>Curiosidade e novos sabores, sem pressão e de forma divertida.</p>
+      </li>
+      <li class="step reveal" style="--c:var(--yellow-d)">
+        <span class="step__n">03</span>
+        <span class="step__ic"><svg class="ic"><use href="#i-chef"/></svg></span>
+        <h3>Preparar</h3>
+        <p>Autonomia e segurança: mão na massa do início ao fim.</p>
+      </li>
+      <li class="step reveal" style="--c:var(--maroon)">
+        <span class="step__n">04</span>
+        <span class="step__ic"><svg class="ic"><use href="#i-heart"/></svg></span>
+        <h3>Aprender</h3>
+        <p>Hábitos para a vida, que começam na cozinha e vão para a mesa da família.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ BENEFÍCIOS ============ -->
+<section class="sec sec--yellow" id="beneficios">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="tag tag--red reveal">Quais benefícios?</span>
+      <h2 class="h2 reveal">O que seu filho desenvolve<br>com a mão na massa</h2>
+    </div>
+    <div class="bens">
+      <article class="ben reveal">
+        <span class="ben__ic" style="--c:var(--red)"><svg class="ic"><use href="#i-apple"/></svg></span>
+        <h3>Alimentação saudável</h3>
+        <p>Incentivamos escolhas que fazem bem para o corpo e para a mente.</p>
+      </article>
+      <article class="ben reveal">
+        <span class="ben__ic" style="--c:var(--orange)"><svg class="ic"><use href="#i-bulb"/></svg></span>
+        <h3>Criatividade</h3>
+        <p>Crianças criam, imaginam e descobrem novas possibilidades a cada receita.</p>
+      </article>
+      <article class="ben reveal">
+        <span class="ben__ic" style="--c:var(--green)"><svg class="ic"><use href="#i-sparkles"/></svg></span>
+        <h3>Autonomia</h3>
+        <p>Mais confiança para fazer escolhas e lidar com responsabilidades na cozinha.</p>
+      </article>
+      <article class="ben reveal">
+        <span class="ben__ic" style="--c:var(--purple)"><svg class="ic"><use href="#i-carrot"/></svg></span>
+        <h3>Novos alimentos</h3>
+        <p>Experimentando novos sabores, cores e texturas de forma divertida.</p>
+      </article>
+      <article class="ben reveal">
+        <span class="ben__ic" style="--c:var(--blue)"><svg class="ic"><use href="#i-users"/></svg></span>
+        <h3>Trabalho em equipe</h3>
+        <p>Cozinhar juntos ensina cooperação, paciência e respeito ao tempo dos colegas.</p>
+      </article>
+      <article class="ben reveal">
+        <span class="ben__ic" style="--c:var(--maroon)"><svg class="ic"><use href="#i-target"/></svg></span>
+        <h3>Coordenação</h3>
+        <p>Misturar, sovar, modelar e decorar: cada etapa trabalha as habilidades motoras.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section class="sec sec--paper" id="como-funciona">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="tag tag--red reveal">Como funciona</span>
+      <h2 class="h2 reveal">Aprender cozinhando,<br><span class="hl">do jeito que criança gosta.</span></h2>
+    </div>
+
+    <div class="facts">
+      <div class="fact reveal">
+        <strong><span data-count="4">4</span></strong>
+        <span>módulos <b>100% práticos</b>, cada um focado em uma área diferente da culinária</span>
+      </div>
+      <div class="fact fact--y reveal">
+        <strong>5–12</strong>
+        <span>anos: turmas pensadas para <b>crianças</b> em cada fase</span>
+      </div>
+      <div class="fact fact--o reveal">
+        <strong><span data-count="100">100</span>%</strong>
+        <span><b>mão na massa</b>: a criança prepara, monta e prova o que fez</span>
+      </div>
+      <div class="fact fact--m reveal">
+        <strong><span data-count="3">3</span>+</strong>
+        <span>cidades com turmas e eventos, e <b>a sua pode ser a próxima</b></span>
+      </div>
+    </div>
+
+    <div class="recipes__head">
+      <h3 class="h3 reveal">Receitas que já saíram das mãozinhas</h3>
+      <div class="recipes__nav">
+        <button class="round" data-scroll="-1" aria-label="Receita anterior"><svg class="ic"><use href="#i-chev-l"/></svg></button>
+        <button class="round" data-scroll="1" aria-label="Próxima receita"><svg class="ic"><use href="#i-chev-r"/></svg></button>
+      </div>
+    </div>
+    <div class="recipes" id="recipes" tabindex="0" aria-label="Receitas preparadas pelas turmas">
+      <article class="recipe">
+        <div class="recipe__img"><img src="img/fotos/macarronada.jpg" alt="Prato de massa fresca com molho pomodoro e manjericão" loading="lazy"></div>
+        <div class="recipe__body">
+          <span class="recipe__tag">Massas</span>
+          <h4>Massa fresca artesanal com molho pomodoro</h4>
+          <p>Farinha, ovos e muita concentração: a turma sovou, abriu e cortou a própria massa.</p>
+        </div>
+      </article>
+      <article class="recipe">
+        <div class="recipe__img"><img src="img/fotos/mini-chef-macarrao.jpg" alt="Mini chef segurando prato de strogonoff com arroz" loading="lazy"></div>
+        <div class="recipe__body">
+          <span class="recipe__tag recipe__tag--o">Pratos</span>
+          <h4>Strogonoff de frango</h4>
+          <p>Um desafio de gente grande, preparado passo a passo pelos pequenos chefs.</p>
+        </div>
+      </article>
+      <article class="recipe">
+        <div class="recipe__img"><img src="img/fotos/cupcake.jpg" alt="Criança mostrando cupcake decorado com chocolate" loading="lazy"></div>
+        <div class="recipe__body">
+          <span class="recipe__tag recipe__tag--y">Confeitaria</span>
+          <h4>Cupcake de cenoura com chocolate</h4>
+          <p>Da massa à decoração com confeitos: cada cupcake ficou único, como cada chef.</p>
+        </div>
+      </article>
+      <article class="recipe">
+        <div class="recipe__img"><img src="img/fotos/hamburguer.jpg" alt="Menina segurando o hambúrguer que preparou" loading="lazy"></div>
+        <div class="recipe__body">
+          <span class="recipe__tag recipe__tag--m">Lanches</span>
+          <h4>Hambúrguer com pão feito pela turma</h4>
+          <p>Massa do pão, modelagem do hambúrguer e montagem: um lanche 100% autoral.</p>
+        </div>
+      </article>
+      <article class="recipe">
+        <div class="recipe__img"><img src="img/fotos/massa-rolo.jpg" alt="Massa aberta com rolo e cortada em tiras sobre a bancada" loading="lazy"></div>
+        <div class="recipe__body">
+          <span class="recipe__tag">Técnicas</span>
+          <h4>Abrir, cortar, modelar</h4>
+          <p>Novas texturas e técnicas que transformam ingredientes simples em pratos especiais.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHEF CUCA ============ -->
+<section class="sec cuca" id="chef-cuca">
+  <div class="cuca__dots" aria-hidden="true"></div>
+  <div class="wrap cuca__grid">
+    <div class="cuca__stage reveal" aria-hidden="true">
+      <div class="cuca__arch">
+        <img src="img/cuca-acenando.png" alt="" loading="lazy">
+      </div>
+      <span class="cuca__name">Chef Cuca</span>
+    </div>
+    <div class="cuca__copy">
+      <span class="tag tag--yellow reveal">Chegou ele!</span>
+      <h2 class="h2 h2--light reveal">Conheça o nosso mascote,<br><span class="cuca__title">o Chef Cuca!</span></h2>
+      <p class="cuca__lead reveal">O amigo que ensina que <b>comer saudável pode ser divertido!</b> Ele acompanha nossos pequenos chefs em cada oficina, desafio, receita e descoberta.</p>
+      <div class="traits">
+        <div class="trait reveal"><span class="trait__ic" style="--c:var(--red)"><svg class="ic"><use href="#i-heart"/></svg></span><div><h3>Alegria que contagia</h3><p>Torna cada experiência inesquecível.</p></div></div>
+        <div class="trait reveal"><span class="trait__ic" style="--c:var(--yellow-d)"><svg class="ic"><use href="#i-chef"/></svg></span><div><h3>Curiosidade que move</h3><p>Incentiva a explorar novos alimentos.</p></div></div>
+        <div class="trait reveal"><span class="trait__ic" style="--c:var(--green)"><svg class="ic"><use href="#i-leaf"/></svg></span><div><h3>Hábitos saudáveis</h3><p>Escolhas que transformam o presente e o futuro.</p></div></div>
+        <div class="trait reveal"><span class="trait__ic" style="--c:var(--blue)"><svg class="ic"><use href="#i-users"/></svg></span><div><h3>Conexão com as famílias</h3><p>Parceiros na missão de formar crianças mais felizes.</p></div></div>
+      </div>
+      <p class="script script--light reveal">Aqui, cada receita é um passo para uma vida melhor!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERIA ============ -->
+<section class="sec sec--cream" id="galeria">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="tag tag--red reveal">Galeria</span>
+      <h2 class="h2 reveal">Pequenas mãos,<br><span class="hl">grandes sorrisos.</span></h2>
+      <p class="sec__sub reveal">Cada olhar de curiosidade, cada nova descoberta e cada sorriso de orgulho nos lembram por que acreditamos tanto nesse projeto.</p>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure class="g g--tall reveal"><img src="img/fotos/hamburguer-2.jpg" alt="Menina de touca laranja segurando um hambúrguer" loading="lazy"><figcaption>Hambúrguer da turma de quinta</figcaption></figure>
+      <figure class="g g--wide reveal"><img src="img/fotos/turma-grande.jpg" alt="Grande turma de crianças com toucas comemorando de braços para cima" loading="lazy"><figcaption>Evento em Ribeirão Preto</figcaption></figure>
+      <figure class="g reveal"><img src="img/fotos/sorriso-2.jpg" alt="Menina sorridente sovando massa" loading="lazy"><figcaption>Sovando a massa</figcaption></figure>
+      <figure class="g g--tall reveal"><img src="img/fotos/mao-na-massa.jpg" alt="Criança misturando massa amarela na tigela" loading="lazy"><figcaption>Massa do cupcake de cenoura</figcaption></figure>
+      <figure class="g reveal"><img src="img/fotos/massa-fresca.jpg" alt="Massa fresca cortada sobre a bancada" loading="lazy"><figcaption>Massa fresca artesanal</figcaption></figure>
+      <figure class="g g--tall reveal"><img src="img/fotos/mini-chef-macarrao.jpg" alt="Menina com avental do Mini Chef segurando o prato" loading="lazy"><figcaption>Strogonoff dos pequenos chefs</figcaption></figure>
+      <figure class="g reveal"><img src="img/fotos/sorriso-1.jpg" alt="Menina sorrindo na cozinha profissional" loading="lazy"><figcaption>Orgulho de chef</figcaption></figure>
+      <figure class="g g--wide reveal"><img src="img/fotos/turma-ribeirao.jpg" alt="Turma posando com os pratos prontos" loading="lazy"><figcaption>Turma 6 · Ribeirão Preto</figcaption></figure>
+      <figure class="g reveal"><img src="img/fotos/macarronada.jpg" alt="Macarronada pronta com molho de tomate" loading="lazy"><figcaption>E a macarronada ficou pronta!</figcaption></figure>
+    </div>
+    <div class="center reveal">
+      <a class="btn btn--ghost" href="https://www.instagram.com/projetominichefaprendiz/" target="_blank" rel="noopener" data-ig>
+        <svg class="ic"><use href="#i-insta"/></svg> Ver mais no Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="quote">
+  <div class="wrap quote__in">
+    <img class="quote__img reveal" src="img/fotos/sorriso-2.jpg" alt="Menina sorridente com touca e avental laranja sovando a massa" loading="lazy">
+    <blockquote class="reveal">
+      <p>O melhor tempero? O orgulho de poder dizer:</p>
+      <strong>“Eu que fiz!”</strong>
+      <cite>Porque a infância passa rápido… mas algumas experiências ficam para sempre.</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ CIDADES ============ -->
+<section class="sec sec--paper" id="cidades">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="tag tag--red reveal">Onde estamos</span>
+      <h2 class="h2 reveal">Mini chefs <span class="hl">invadindo cozinhas</span><br>pelo Brasil</h2>
+    </div>
+
+    <div class="cities">
+      <article class="city reveal">
+        <span class="city__pin"><svg class="ic"><use href="#i-pin"/></svg></span>
+        <h3>Ribeirão Preto <small>SP</small></h3>
+        <p>Turmas regulares com aulas práticas, além do grande evento na ABRASEL Alta Mogiana.</p>
+      </article>
+      <article class="city reveal">
+        <span class="city__pin"><svg class="ic"><use href="#i-pin"/></svg></span>
+        <h3>Indaiatuba <small>SP</small></h3>
+        <p>Eventos marcados por muita alegria, aprendizado e crianças colocando a mão na massa.</p>
+      </article>
+      <article class="city reveal">
+        <span class="city__pin"><svg class="ic"><use href="#i-pin"/></svg></span>
+        <h3>Goiânia <small>GO</small></h3>
+        <p>O Mini Chef Aprendiz também levou suas experiências para a capital goiana.</p>
+      </article>
+      <article class="city city--next reveal">
+        <span class="city__pin"><svg class="ic"><use href="#i-plus"/></svg></span>
+        <h3>Sua cidade?</h3>
+        <p>Ela pode ser a próxima a receber uma turminha. Conte pra gente aqui embaixo!</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSCRIÇÃO ============ -->
+<section class="sec signup" id="inscricao">
+  <div class="wrap signup__grid">
+    <div class="signup__copy">
+      <span class="tag tag--yellow reveal">Inscrições</span>
+      <h2 class="h2 h2--light reveal">Faça a inscrição<br>do seu filho!</h2>
+      <p class="reveal">Preencha os dados e fale direto com a nossa equipe pelo WhatsApp. Vamos te contar sobre as próximas turmas e o polo mais próximo de você.</p>
+      <ul class="checks checks--light reveal">
+        <li><svg class="ic"><use href="#i-check"/></svg> Atendimento rápido e humano</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Informações sobre datas e turmas da sua cidade</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Sem compromisso</li>
+      </ul>
+      <img class="signup__logo reveal" src="img/logo.png" alt="Logo Mini Chef Aprendiz" loading="lazy">
+    </div>
+
+    <form class="card form reveal" id="form" novalidate>
+      <h3>Quero saber mais 👩‍🍳</h3>
+      <label class="field">
+        <span>Nome do responsável</span>
+        <input name="nome" type="text" autocomplete="name" placeholder="Seu nome" required>
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span>Nome da criança</span>
+          <input name="crianca" type="text" placeholder="Nome do pequeno chef">
+        </label>
+        <label class="field field--sm">
+          <span>Idade</span>
+          <select name="idade" required>
+            <option value="">—</option>
+            <option>5</option><option>6</option><option>7</option><option>8</option>
+            <option>9</option><option>10</option><option>11</option><option>12</option>
+          </select>
+        </label>
+      </div>
+      <label class="field">
+        <span>Cidade</span>
+        <input name="cidade" type="text" autocomplete="address-level2" placeholder="Ex.: Ribeirão Preto – SP" required>
+      </label>
+      <p class="form__err" id="formErr" role="alert" hidden>Preencha nome, idade e cidade para continuar.</p>
+      <button class="btn btn--red btn--lg btn--block" type="submit">
+        <svg class="ic"><use href="#i-chat"/></svg> Enviar pelo WhatsApp
+      </button>
+      <a class="btn btn--yellow btn--block form__link" id="formLink" href="#" target="_blank" rel="noopener" hidden>Abrir conversa no WhatsApp</a>
+      <p class="form__alt">Prefere o Instagram? <a href="https://ig.me/m/projetominichefaprendiz" target="_blank" rel="noopener">Chame no Direct</a></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec sec--cream" id="duvidas">
+  <div class="wrap faq-wrap">
+    <div class="sec__head sec__head--left">
+      <span class="tag tag--red reveal">Dúvidas frequentes</span>
+      <h2 class="h2 reveal">Perguntas dos<br><span class="hl">papais e mamães</span></h2>
+      <p class="sec__sub reveal">Não encontrou o que procurava? Fale com a gente pelo WhatsApp ou Instagram.</p>
+    </div>
+    <div class="faq">
+      <details class="reveal" open>
+        <summary>Para qual idade é o Mini Chef Aprendiz?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>O programa é pensado para crianças de <b>5 a 12 anos</b>. As atividades respeitam cada fase, sempre com foco em autonomia e segurança.</p>
+      </details>
+      <details class="reveal">
+        <summary>Como o curso é organizado?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>O curso é realizado em <b>4 módulos 100% práticos</b>, cada um focado em uma área diferente da culinária. Em cada encontro a criança conhece, experimenta, prepara e aprende.</p>
+      </details>
+      <details class="reveal">
+        <summary>Meu filho precisa já saber cozinhar?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Não! Cada experiência é pensada para que a criança aprenda na prática, no seu ritmo, de forma divertida e significativa.</p>
+      </details>
+      <details class="reveal">
+        <summary>As crianças comem o que preparam?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Sim, e essa é uma das partes favoritas! Depois de colocar a mão na massa, chega a hora de saborear e mostrar com orgulho cada criação.</p>
+      </details>
+      <details class="reveal">
+        <summary>É só um curso de culinária?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>É muito mais! O Mini Chef Aprendiz é um <b>Programa de Educação Alimentar Infantil</b>: a culinária é a ferramenta para criar uma relação positiva com os alimentos e hábitos saudáveis para a vida.</p>
+      </details>
+      <details class="reveal">
+        <summary>Como faço a inscrição?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Preencha o formulário acima ou chame a gente no WhatsApp ou no Direct do Instagram. Nossa equipe informa as próximas datas e o polo mais próximo de você.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="final">
+  <div class="wrap final__in">
+    <img src="img/logo.png" alt="" class="final__logo" loading="lazy">
+    <h2 class="reveal">Pequenos Chefs.<br><span>Grandes Hábitos.</span></h2>
+    <p class="reveal">Isso é só o começo. Venha fazer parte dessa receita!</p>
+    <div class="final__ctas reveal">
+      <a href="#inscricao" class="btn btn--yellow btn--lg" data-wa><svg class="ic"><use href="#i-chat"/></svg> Inscrever meu filho</a>
+      <a href="https://www.instagram.com/projetominichefaprendiz/" target="_blank" rel="noopener" class="btn btn--outline-light btn--lg" data-ig><svg class="ic"><use href="#i-insta"/></svg> @projetominichefaprendiz</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img src="img/logo.png" alt="Mini Chef Aprendiz" width="84" height="84" loading="lazy">
+      <p><b>Mini Chef Aprendiz</b><br>Programa de Educação Alimentar Infantil.<br>Muito mais que culinária.</p>
+    </div>
+    <nav class="foot__nav" aria-label="Rodapé">
+      <h4>Navegue</h4>
+      <a href="#programa">O Programa</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#chef-cuca">Chef Cuca</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="foot__nav">
+      <h4>Fale com a gente</h4>
+      <a href="#inscricao" data-wa><svg class="ic"><use href="#i-chat"/></svg> WhatsApp</a>
+      <a href="https://www.instagram.com/projetominichefaprendiz/" target="_blank" rel="noopener" data-ig><svg class="ic"><use href="#i-insta"/></svg> Instagram</a>
+      <span class="foot__cities"><svg class="ic"><use href="#i-pin"/></svg> Ribeirão Preto · Indaiatuba · Goiânia</span>
+    </div>
+  </div>
+  <div class="wrap foot__bottom">
+    <span>© <span id="ano">2026</span> Mini Chef Aprendiz. Todos os direitos reservados.</span>
+    <span class="foot__motto">Cozinhar · Aprender · Se divertir</span>
+  </div>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<a class="wa-float" href="#inscricao" data-wa aria-label="Falar no WhatsApp">
+  <svg class="ic ic--lg"><use href="#i-chat"/></svg>
+  <span>Fale com a gente</span>
+</a>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+  <button class="lb__close round" id="lbClose" aria-label="Fechar"><svg class="ic"><use href="#i-x"/></svg></button>
+  <button class="lb__prev round" id="lbPrev" aria-label="Anterior"><svg class="ic"><use href="#i-chev-l"/></svg></button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb__next round" id="lbNext" aria-label="Próxima"><svg class="ic"><use href="#i-chev-r"/></svg></button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
