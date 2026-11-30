@@ -3,7 +3,7 @@
    Formato: 55 + DDD + número, só dígitos (ex.: 5516999999999)
    ========================================================= */
 const CONFIG = {
-  whatsapp: '5516999999999',
+  whatsapp: '5519974010924',
   instagram: 'https://www.instagram.com/projetominichefaprendiz/',
   mensagemPadrao: 'Olá! Vim pelo site do Mini Chef Aprendiz e quero saber mais sobre as inscrições. 👩‍🍳'
 };
